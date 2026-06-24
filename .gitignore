@@ -1,0 +1,16 @@
+#practica 1 
+Practica1_VS12026/
+
+# daemon
+Programa/daemon/*
+!Programa/daemon/daemon.c
+!Programa/daemon/Makefile
+!Programa/daemon/adduser.sh
+
+# lkm
+Programa/lkm/*
+!Programa/lkm/lkm.c
+!Programa/lkm/Makefile
+
+# Kernel
+Kernel/linux-6.8.0/
