@@ -1,1 +1,0 @@
-savedcmd_/home/practica_1/lkm/lkm.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o /home/practica_1/lkm/lkm.ko /home/practica_1/lkm/lkm.o /home/practica_1/lkm/lkm.mod.o

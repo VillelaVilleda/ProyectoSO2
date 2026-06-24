@@ -1,93 +1,158 @@
-# ========================================================
-# IGNORAR (NO subir al repositorio)
-# ========================================================
-
-# --- Ejecutables compilados ---
-Programa/daemon/daemon_so2
-Programa/daemon/daemon
-*.o
-*.out
-*.exe
-*.so
-*.a
-
-# --- Módulos LKM compilados ---
-Programa/lkm/*.ko
-Programa/lkm/*.o
-Programa/lkm/*.mod
-Programa/lkm/.*.cmd
-Programa/lkm/modules.order
-Programa/lkm/Module.symvers
-Programa/lkm/*.mod.c
-Programa/lkm/*.mod.o
-
-# --- Logs y backups ---
-Programa/daemon/daemon.log
-Programa/daemon/*.bak
-*.log
-
-# --- Kernel (todo el kernel - demasiado grande) ---
+# ============================================
+# KERNEL COMPLETO - NO SUBIR A GITHUB
+# ============================================
+# El kernel completo pesa > 1GB y excede los límites de GitHub
 Kernel/linux-6.8.0/
-Kernel/*.iso
-Kernel/*.img
-Kernel/*.vmlinuz
-Kernel/*.initrd
+Kernel/linux-*/
+Kernel/*.tar.bz2
+Kernel/*.tar.xz
+Kernel/*.gz
+Kernel/*.bz2
+Kernel/*.xz
 
-# --- Node modules (dashboard) ---
+# Archivos compilados del kernel
+*.vmlinux
+*.tmp_vmlinux*
+*.ko
+*.o
+*.mod.c
+*.mod.o
+*.cmd
+*.a
+*.so
+*.elf
+System.map
+Module.symvers
+.config
+.config.old
+*.old
+*.orig
+*.rej
+*.patch
+
+# Archivos del boot
+arch/x86/boot/compressed/vmlinux.bin
+arch/x86/boot/*.bin
+boot/*
+
+# Herramientas del kernel
+tools/bpf/bpftool/vmlinux
+tools/bpf/bpftool/*.o
+tools/bpf/bpftool/*.a
+
+# ============================================
+# NODE.JS Y DEPENDENCIAS
+# ============================================
 Dashboard/node_modules/
 Dashboard/dist/
-Dashboard/.next/
-Dashboard/out/
-Dashboard/build/
+Dashboard/.vite/
+Dashboard/.cache/
+Dashboard/package-lock.json
+Dashboard/yarn.lock
+Dashboard/pnpm-lock.yaml
+Dashboard/*.log
+Dashboard/npm-debug.log*
+Dashboard/yarn-debug.log*
+Dashboard/yarn-error.log*
 
-# --- IDE y editor ---
-.vscode/
-.idea/
+# ============================================
+# ARCHIVOS COMPILADOS DEL PROYECTO
+# ============================================
+Programa/daemon/daemon_so2
+Programa/daemon/*.o
+Programa/daemon/*.out
+Programa/daemon/*.log
+Programa/daemon/*.core
+
+Programa/lkm/*.ko
+Programa/lkm/*.o
+Programa/lkm/*.mod.c
+Programa/lkm/*.mod.o
+Programa/lkm/Module.symvers
+Programa/lkm/modules.order
+Programa/lkm/*.cmd
+Programa/lkm/*.orig
+
+# Archivos de prueba grandes
+Programa/archivos_prueba/*.bin
+Programa/archivos_prueba/*.iso
+Programa/archivos_prueba/*.img
+Programa/archivos_prueba/*.tar
+Programa/archivos_prueba/*.gz
+
+# ============================================
+# ARCHIVOS DE LOG Y TEMPORALES
+# ============================================
+*.log
+*.tmp
+*.temp
 *.swp
 *.swo
 *~
+*.bak
+*.backup
+*.cache
+*.pid
+*.lock
+
+# Logs del sistema
+daemon.log
+monitor.log
+alertas.log
+*.log.*
+
+# ============================================
+# IMÁGENES GRANDES (>5MB) - OPCIONAL
+# ============================================
+# Si tus capturas son muy grandes (>5MB), descomenta:
+# Documentacion/Imagenes/*.png
+# Documentacion/Imagenes/*.jpg
+# Documentacion/Imagenes/*.jpeg
+# Documentacion/Imagenes/*.gif
+# Documentacion/Imagenes/*.bmp
+
+# ============================================
+# ARCHIVOS DEL SISTEMA
+# ============================================
 .DS_Store
 Thumbs.db
+.desktop
+*.lnk
+*.exe
+*.dll
+*.msi
 
-# --- Archivos de sistema ---
-*.tmp
-*.temp
-core
-*.core
+# ============================================
+# ARCHIVOS DE CONFIGURACIÓN PERSONAL
+# ============================================
+.env
+.env.local
+.env.*.local
+.vscode/
+.idea/
+*.code-workspace
 
+# ============================================
+# ARCHIVOS DE BLACKLIST (OPCIONAL)
+# ============================================
+# Si no quieres subir la blacklist con hashes reales:
+# blacklist.json
+# *.blacklist.json
 
-# ========================================================
-# INCLUIR (SÍ subir al repositorio)
-# ========================================================
+# ============================================
+# ARCHIVOS DE COMPRESIÓN
+# ============================================
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tbz2
 
-# ! = NEGACIÓN - Incluir estos archivos aunque estén en una carpeta ignorada
-
-# --- INCLUIR el código de las syscalls ---
-!Kernel/syscalls/
-!Kernel/syscalls/*.c
-!Kernel/syscalls/*.h
-!Kernel/syscalls/Makefile
-
-# --- INCLUIR la configuración del kernel (solo archivos esenciales) ---
-!Kernel/linux-6.8.0/.config
-!Kernel/linux-6.8.0/arch/x86/entry/syscalls/syscall_64.tbl
-!Kernel/linux-6.8.0/include/linux/syscalls.h
-
-# --- INCLUIR documentación y scripts ---
-!*.md
-!*.txt
-!*.sh
-!Programa/blackList/blacklist.json
-
-# --- INCLUIR archivos de configuración del proyecto ---
-!Makefile
-!README.md
-!.gitignore
-practica_1/lkm/*.ko
-practica_1/lkm/*.mod
-practica_1/lkm/*.mod.c
-practica_1/lkm/.*.cmd
-practica_1/lkm/modules.order
-practica_1/lkm/Module.symvers
-practica_1/daemon/daemon_monitor
-practica_1/
+# ============================================
+# BACKUPS DE MANUALES (OPCIONAL)
+# ============================================
+Documentacion/*.bak
+Documentacion/*.old
+Documentacion/*~ 

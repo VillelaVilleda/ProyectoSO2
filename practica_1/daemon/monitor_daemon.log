@@ -1,0 +1,16 @@
+[2026-06-11 15:20:35] Daemon iniciado con PID 7522
+[2026-06-11 15:20:35] Blacklist cargada: 5 hashes
+[2026-06-11 15:20:35] Escuchando eventos en /proc/monitor_buzon ...
+[2026-06-11 15:50:20] Evento: CREADO /home/jose/Escritorio/prueba.txt
+[2026-06-11 15:50:20] SHA256: E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+[2026-06-11 15:50:20] Archivo limpio: /home/jose/Escritorio/prueba.txt
+[2026-06-11 15:50:45] Evento: RENOMBRADO /home/jose/Escritorio/prueba.txt
+[2026-06-11 15:50:45] SHA256: 41D85E0B52944EE2917ADFD73A2B7CE3D3C8368533A75E54DB881FAC6C9AD176
+[2026-06-11 15:50:45] Archivo limpio: /home/jose/Escritorio/prueba.txt
+[2026-06-11 15:51:09] Evento: CREADO /home/jose/Escritorio/Simulated.Adware.Popup.txt
+[2026-06-11 15:51:09] SHA256: 4874C2334A7FDA0087DCEE906F0E82F9D3C45F36F17DE165078468999F859E6E
+[2026-06-11 15:51:09] Archivo limpio: /home/jose/Escritorio/Simulated.Adware.Popup.txt
+[2026-06-11 15:51:31] Evento: CREADO /home/jose/Escritorio/Simulated.Spyware.Tracker.txt
+[2026-06-11 15:51:31] SHA256: 3B42566A98248E1644FA88F046117B1F9C8EB8BF02C78B11AE8C88193D366219
+[2026-06-11 15:51:31] ALERTA DE SEGURIDAD: Archivo MALICIOSO: /home/jose/Escritorio/Simulated.Spyware.Tracker.txt Hash: 3B42566A98248E1644FA88F046117B1F9C8EB8BF02C78B11AE8C88193D366219
+[2026-06-11 15:52:07] Daemon recibió SIGTERM y se está cerrando
