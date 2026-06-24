@@ -1,0 +1,1 @@
+savedcmd_drivers/scsi/modules.order := {   cat drivers/scsi/device_handler/modules.order;   cat drivers/scsi/megaraid/modules.order;   echo drivers/scsi/scsi_transport_spi.o;   echo drivers/scsi/scsi_transport_fc.o;   echo drivers/scsi/scsi_transport_sas.o; :; } > drivers/scsi/modules.order

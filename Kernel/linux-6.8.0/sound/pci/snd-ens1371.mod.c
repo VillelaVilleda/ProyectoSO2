@@ -1,0 +1,186 @@
+#include <linux/module.h>
+#define INCLUDE_VERMAGIC
+#include <linux/build-salt.h>
+#include <linux/elfnote-lto.h>
+#include <linux/export-internal.h>
+#include <linux/vermagic.h>
+#include <linux/compiler.h>
+
+#ifdef CONFIG_UNWINDER_ORC
+#include <asm/orc_header.h>
+ORC_HEADER;
+#endif
+
+BUILD_SALT;
+BUILD_LTO_INFO;
+
+MODULE_INFO(vermagic, VERMAGIC_STRING);
+MODULE_INFO(name, KBUILD_MODNAME);
+
+__visible struct module __this_module
+__section(".gnu.linkonce.this_module") = {
+	.name = KBUILD_MODNAME,
+	.init = init_module,
+#ifdef CONFIG_MODULE_UNLOAD
+	.exit = cleanup_module,
+#endif
+	.arch = MODULE_ARCH_INIT,
+};
+
+MODULE_INFO(intree, "Y");
+
+#ifdef CONFIG_MITIGATION_RETPOLINE
+MODULE_INFO(retpoline, "Y");
+#endif
+
+
+
+static const char ____versions[]
+__used __section("__versions") =
+	"\x1c\x00\x00\x00\xe7\x3e\x65\xba"
+	"gameport_set_phys\0\0\0"
+	"\x1c\x00\x00\x00\x4e\xe3\x4d\x05"
+	"snd_rawmidi_receive\0"
+	"\x24\x00\x00\x00\x6d\xfc\x40\x1c"
+	"devm_request_threaded_irq\0\0\0"
+	"\x20\x00\x00\x00\xe8\xe9\xa1\x67"
+	"snd_rawmidi_transmit\0\0\0\0"
+	"\x14\x00\x00\x00\x1a\x8d\x7b\x76"
+	"snd_ctl_add\0"
+	"\x18\x00\x00\x00\x1e\x02\x2d\x24"
+	"snd_ac97_resume\0"
+	"\x14\x00\x00\x00\x9e\xdc\x9b\xf9"
+	"snd_pcm_new\0"
+	"\x20\x00\x00\x00\x4d\x43\xe2\xa1"
+	"snd_pcm_add_chmap_ctls\0\0"
+	"\x1c\x00\x00\x00\x8b\x15\x51\xae"
+	"snd_card_register\0\0\0"
+	"\x20\x00\x00\x00\x6e\x14\x24\x37"
+	"__pci_register_driver\0\0\0"
+	"\x18\x00\x00\x00\x0a\x15\xc7\x36"
+	"param_array_ops\0"
+	"\x1c\x00\x00\x00\x19\xe5\xd7\xcf"
+	"pci_request_regions\0"
+	"\x20\x00\x00\x00\x3d\x8f\xbd\x28"
+	"snd_card_free_on_error\0\0"
+	"\x20\x00\x00\x00\x06\x1b\x8d\x2e"
+	"snd_card_rw_proc_new\0\0\0\0"
+	"\x18\x00\x00\x00\x46\xcc\x3b\x53"
+	"snd_ac97_mixer\0\0"
+	"\x14\x00\x00\x00\x44\x43\x96\xe2"
+	"__wake_up\0\0\0"
+	"\x20\x00\x00\x00\x0b\x05\xdb\x34"
+	"_raw_spin_lock_irqsave\0\0"
+	"\x18\x00\x00\x00\xac\x28\x2a\x98"
+	"snd_ac97_bus\0\0\0\0"
+	"\x18\x00\x00\x00\x64\xbd\x8f\xba"
+	"_raw_spin_lock\0\0"
+	"\x1c\x00\x00\x00\xfb\xc7\x78\xe0"
+	"snd_pcm_set_sync\0\0\0\0"
+	"\x20\x00\x00\x00\xdd\x39\xb4\x77"
+	"pci_unregister_driver\0\0\0"
+	"\x1c\x00\x00\x00\xc2\xc7\x35\x10"
+	"__release_region\0\0\0\0"
+	"\x14\x00\x00\x00\xbb\x6d\xfb\xbd"
+	"__fentry__\0\0"
+	"\x24\x00\x00\x00\xa1\xc6\x35\xba"
+	"gameport_unregister_port\0\0\0\0"
+	"\x18\x00\x00\x00\xf5\xd9\x8d\xa8"
+	"snd_ctl_new1\0\0\0\0"
+	"\x1c\x00\x00\x00\x7b\xcc\x27\x84"
+	"_raw_spin_lock_irq\0\0"
+	"\x1c\x00\x00\x00\xcb\xf6\xfd\xf0"
+	"__stack_chk_fail\0\0\0\0"
+	"\x1c\x00\x00\x00\x9f\xb9\xe1\x04"
+	"snd_pcm_std_chmaps\0\0"
+	"\x28\x00\x00\x00\xb3\x1c\xa2\x87"
+	"__ubsan_handle_out_of_bounds\0\0\0\0"
+	"\x28\x00\x00\x00\xb5\x3a\x68\x37"
+	"snd_pcm_hw_constraint_ratdens\0\0\0"
+	"\x1c\x00\x00\x00\xf2\x4d\x68\x50"
+	"snd_ac97_suspend\0\0\0\0"
+	"\x24\x00\x00\x00\x47\x06\x57\x2b"
+	"snd_ctl_boolean_mono_info\0\0\0"
+	"\x14\x00\x00\x00\xa2\x30\xe0\x14"
+	"_dev_err\0\0\0\0"
+	"\x24\x00\x00\x00\x3d\x5c\x83\x63"
+	"__gameport_register_port\0\0\0\0"
+	"\x1c\x00\x00\x00\x63\xa5\x03\x4c"
+	"random_kmalloc_seed\0"
+	"\x14\x00\x00\x00\x4b\x8d\xfa\x4d"
+	"mutex_lock\0\0"
+	"\x20\x00\x00\x00\x53\x0f\x75\x4b"
+	"_raw_spin_unlock_irq\0\0\0\0"
+	"\x18\x00\x00\x00\x95\x9c\x5a\xd8"
+	"snd_pcm_set_ops\0"
+	"\x18\x00\x00\x00\x9f\x0c\xfb\xce"
+	"__mutex_init\0\0\0\0"
+	"\x24\x00\x00\x00\x70\xce\x5c\xd3"
+	"_raw_spin_unlock_irqrestore\0"
+	"\x28\x00\x00\x00\x80\x19\xc9\x2b"
+	"snd_pcm_set_managed_buffer_all\0\0"
+	"\x18\x00\x00\x00\x92\x6c\xdf\xdb"
+	"ioport_resource\0"
+	"\x14\x00\x00\x00\x4f\x51\xd6\xe5"
+	"_dev_warn\0\0\0"
+	"\x18\x00\x00\x00\xfc\xe8\x70\x21"
+	"pci_set_master\0\0"
+	"\x18\x00\x00\x00\x5b\x66\x34\x4b"
+	"param_ops_charp\0"
+	"\x1c\x00\x00\x00\xca\x39\x82\x5b"
+	"__x86_return_thunk\0\0"
+	"\x18\x00\x00\x00\xef\x7d\xdd\xad"
+	"snd_rawmidi_new\0"
+	"\x10\x00\x00\x00\xfd\xf9\x3f\x3c"
+	"sprintf\0"
+	"\x2c\x00\x00\x00\x61\xe5\x48\xa6"
+	"__ubsan_handle_shift_out_of_bounds\0\0"
+	"\x1c\x00\x00\x00\xe9\x16\x99\x33"
+	"snd_rawmidi_set_ops\0"
+	"\x18\x00\x00\x00\x38\xf0\x13\x32"
+	"mutex_unlock\0\0\0\0"
+	"\x18\x00\x00\x00\x0b\x3e\xdb\x2a"
+	"param_ops_bool\0\0"
+	"\x1c\x00\x00\x00\x9c\x1a\x3f\x82"
+	"snd_devm_card_new\0\0\0"
+	"\x18\x00\x00\x00\xd6\xdf\xe3\xea"
+	"__const_udelay\0\0"
+	"\x20\x00\x00\x00\x87\xfc\x53\x8b"
+	"snd_pci_quirk_lookup\0\0\0\0"
+	"\x14\x00\x00\x00\x4d\x95\xbd\x31"
+	"seq_printf\0\0"
+	"\x1c\x00\x00\x00\xb3\x51\x73\xc0"
+	"__SCT__cond_resched\0"
+	"\x28\x00\x00\x00\xcb\x1f\x50\x5e"
+	"snd_pcm_hw_constraint_ratnums\0\0\0"
+	"\x20\x00\x00\x00\xc5\x05\x62\xde"
+	"snd_pcm_period_elapsed\0\0"
+	"\x18\x00\x00\x00\x1a\xd3\x1b\xc6"
+	"kmalloc_trace\0\0\0"
+	"\x2c\x00\x00\x00\xc6\xfa\xb1\x54"
+	"__ubsan_handle_load_invalid_value\0\0\0"
+	"\x18\x00\x00\x00\xea\xc4\xe0\xbb"
+	"param_ops_int\0\0\0"
+	"\x1c\x00\x00\x00\xd5\xe6\x04\xee"
+	"pcim_enable_device\0\0"
+	"\x1c\x00\x00\x00\x34\x4b\xb5\xb5"
+	"_raw_spin_unlock\0\0\0\0"
+	"\x10\x00\x00\x00\xf9\x82\xa4\xf9"
+	"msleep\0\0"
+	"\x18\x00\x00\x00\x4f\x17\xff\xb4"
+	"kmalloc_caches\0\0"
+	"\x1c\x00\x00\x00\x08\x16\xbd\x85"
+	"__request_region\0\0\0\0"
+	"\x20\x00\x00\x00\x36\x93\x6a\xe5"
+	"snd_pcm_format_width\0\0\0\0"
+	"\x18\x00\x00\x00\x79\x51\x44\x8c"
+	"module_layout\0\0\0"
+	"\x00\x00\x00\x00\x00\x00\x00\x00";
+
+MODULE_INFO(depends, "gameport,snd-rawmidi,snd,snd-ac97-codec,snd-pcm");
+
+MODULE_ALIAS("pci:v00001274d00001371sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v00001274d00005880sv*sd*bc*sc*i*");
+MODULE_ALIAS("pci:v00001102d00008938sv*sd*bc*sc*i*");
+
+MODULE_INFO(srcversion, "CBF5131E6161DA94FC79C81");

@@ -1,0 +1,11 @@
+!<thin>
+//                                              76        `
+watchdog_core.o/
+watchdog_dev.o/
+watchdog_pretimeout.o/
+pretimeout_noop.o/
+
+/0              0           0     0     644     370568    `
+/17             0           0     0     644     355016    `
+/33             0           0     0     644     200384    `
+/56             0           0     0     644     165032    `

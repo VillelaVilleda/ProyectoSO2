@@ -1,0 +1,64 @@
+!<thin>
+//                                              534       `
+core/fb_notify.o/
+core/fb_info.o/
+core/fbmem.o/
+core/fbcmap.o/
+core/modedb.o/
+core/fbcvt.o/
+core/fb_cmdline.o/
+core/fb_backlight.o/
+core/fbmon.o/
+core/fb_defio.o/
+core/fb_chrdev.o/
+core/fb_procfs.o/
+core/fbsysfs.o/
+core/fbcon.o/
+core/bitblit.o/
+core/softcursor.o/
+core/tileblit.o/
+core/fbcon_rotate.o/
+core/fbcon_cw.o/
+core/fbcon_ud.o/
+core/fbcon_ccw.o/
+core/cfbfillrect.o/
+core/cfbcopyarea.o/
+core/cfbimgblt.o/
+core/fb_io_fops.o/
+core/sysfillrect.o/
+core/syscopyarea.o/
+core/sysimgblt.o/
+core/fb_sys_fops.o/
+imsttfb.o/
+asiliantfb.o/
+/0              0           0     0     644     27656     `
+/18             0           0     0     644     249784    `
+/34             0           0     0     644     326648    `
+/48             0           0     0     644     303384    `
+/63             0           0     0     644     302336    `
+/78             0           0     0     644     44208     `
+/92             0           0     0     644     24208     `
+/111            0           0     0     644     7432      `
+/132            0           0     0     644     327216    `
+/146            0           0     0     644     315424    `
+/163            0           0     0     644     319888    `
+/181            0           0     0     644     255576    `
+/199            0           0     0     644     299232    `
+/215            0           0     0     644     624800    `
+/229            0           0     0     644     286472    `
+/245            0           0     0     644     256648    `
+/264            0           0     0     644     264512    `
+/281            0           0     0     644     266448    `
+/302            0           0     0     644     287896    `
+/319            0           0     0     644     287376    `
+/336            0           0     0     644     288696    `
+/354            0           0     0     644     335528    `
+/374            0           0     0     644     322512    `
+/394            0           0     0     644     287368    `
+/412            0           0     0     644     269792    `
+/431            0           0     0     644     298624    `
+/451            0           0     0     644     269976    `
+/471            0           0     0     644     273104    `
+/489            0           0     0     644     260320    `
+/509            0           0     0     644     368592    `
+/520            0           0     0     644     341880    `

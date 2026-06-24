@@ -1,0 +1,39 @@
+!<thin>
+//                                              258       `
+tpm-chip.o/
+tpm-dev-common.o/
+tpm-dev.o/
+tpm-interface.o/
+tpm1-cmd.o/
+tpm2-cmd.o/
+tpmrm-dev.o/
+tpm2-space.o/
+tpm-sysfs.o/
+eventlog/common.o/
+eventlog/tpm1.o/
+eventlog/tpm2.o/
+tpm_ppi.o/
+eventlog/acpi.o/
+eventlog/efi.o/
+tpm_tis_core.o/
+tpm_tis.o/
+tpm_crb.o/
+
+/0              0           0     0     644     239040    `
+/12             0           0     0     644     225568    `
+/30             0           0     0     644     196368    `
+/41             0           0     0     644     284096    `
+/58             0           0     0     644     273480    `
+/70             0           0     0     644     307520    `
+/82             0           0     0     644     191632    `
+/95             0           0     0     644     250560    `
+/109            0           0     0     644     279464    `
+/122            0           0     0     644     194608    `
+/141            0           0     0     644     199024    `
+/158            0           0     0     644     194136    `
+/175            0           0     0     644     226192    `
+/186            0           0     0     644     184424    `
+/203            0           0     0     644     187384    `
+/219            0           0     0     644     394968    `
+/235            0           0     0     644     253904    `
+/246            0           0     0     644     298800    `

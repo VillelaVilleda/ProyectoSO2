@@ -1,0 +1,50 @@
+!<thin>
+//                                              360       `
+amd/iommu.o/
+amd/init.o/
+amd/quirks.o/
+amd/io_pgtable.o/
+amd/io_pgtable_v2.o/
+intel/dmar.o/
+intel/iommu.o/
+intel/pasid.o/
+intel/nested.o/
+intel/trace.o/
+intel/cap_audit.o/
+intel/svm.o/
+intel/irq_remapping.o/
+intel/perfmon.o/
+iommu.o/
+iommu-traces.o/
+iommu-sysfs.o/
+dma-iommu.o/
+io-pgtable.o/
+iova.o/
+irq_remapping.o/
+virtio-iommu.o/
+iommu-sva.o/
+io-pgfault.o/
+/0              0           0     0     644     743968    `
+/13             0           0     0     644     677120    `
+/25             0           0     0     644     16672     `
+/39             0           0     0     644     298840    `
+/57             0           0     0     644     255312    `
+/78             0           0     0     644     580664    `
+/92             0           0     0     644     997392    `
+/107            0           0     0     644     401328    `
+/122            0           0     0     644     296608    `
+/138            0           0     0     644     335416    `
+/153            0           0     0     644     299576    `
+/172            0           0     0     644     380272    `
+/185            0           0     0     644     457352    `
+/208            0           0     0     644     461000    `
+/225            0           0     0     644     731384    `
+/234            0           0     0     644     344456    `
+/250            0           0     0     644     220424    `
+/265            0           0     0     644     518240    `
+/278            0           0     0     644     202856    `
+/292            0           0     0     644     164200    `
+/300            0           0     0     644     33496     `
+/317            0           0     0     644     369728    `
+/333            0           0     0     644     238696    `
+/346            0           0     0     644     238480    `

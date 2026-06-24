@@ -1,0 +1,26 @@
+!<thin>
+//                                              176       `
+dma-buf.o/
+dma-fence.o/
+dma-fence-array.o/
+dma-fence-chain.o/
+dma-fence-unwrap.o/
+dma-resv.o/
+dma-heap.o/
+heaps/system_heap.o/
+sync_file.o/
+sw_sync.o/
+sync_debug.o/
+udmabuf.o/
+/0              0           0     0     644     374264    `
+/11             0           0     0     644     439872    `
+/24             0           0     0     644     137288    `
+/43             0           0     0     644     218424    `
+/62             0           0     0     644     138672    `
+/82             0           0     0     644     305824    `
+/94             0           0     0     644     264048    `
+/106            0           0     0     644     257792    `
+/127            0           0     0     644     188248    `
+/140            0           0     0     644     378200    `
+/151            0           0     0     644     165872    `
+/165            0           0     0     644     302848    `

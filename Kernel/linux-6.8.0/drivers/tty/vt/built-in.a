@@ -1,0 +1,18 @@
+!<thin>
+//                                              104       `
+vt_ioctl.o/
+vc_screen.o/
+selection.o/
+keyboard.o/
+consolemap.o/
+consolemap_deftbl.o/
+vt.o/
+defkeymap.o/
+/0              0           0     0     644     394664    `
+/12             0           0     0     644     276904    `
+/25             0           0     0     644     243120    `
+/38             0           0     0     644     585792    `
+/50             0           0     0     644     288048    `
+/64             0           0     0     644     5392      `
+/85             0           0     0     644     750384    `
+/91             0           0     0     644     20672     `

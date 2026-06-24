@@ -1,0 +1,31 @@
+!<thin>
+//                                              216       `
+libata-core.o/
+libata-scsi.o/
+libata-eh.o/
+libata-transport.o/
+libata-trace.o/
+libata-sata.o/
+libata-sff.o/
+libata-pmp.o/
+libata-acpi.o/
+libata-zpodd.o/
+libata-pata-timings.o/
+ata_piix.o/
+pata_sis.o/
+ata_generic.o/
+
+/0              0           0     0     644     1452744   `
+/15             0           0     0     644     764064    `
+/30             0           0     0     644     756280    `
+/43             0           0     0     644     363072    `
+/63             0           0     0     644     74800     `
+/79             0           0     0     644     425256    `
+/94             0           0     0     644     688304    `
+/108            0           0     0     644     352288    `
+/122            0           0     0     644     375744    `
+/137            0           0     0     644     325016    `
+/153            0           0     0     644     285792    `
+/176            0           0     0     644     390392    `
+/188            0           0     0     644     343592    `
+/200            0           0     0     644     289304    `

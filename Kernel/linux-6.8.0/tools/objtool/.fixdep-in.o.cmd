@@ -1,0 +1,1 @@
+cmd_/home/ProyectoFinal/ProyectoUnico_VS12026/Kernel/linux-6.8.0/tools/objtool/fixdep-in.o :=  ld -r -o /home/ProyectoFinal/ProyectoUnico_VS12026/Kernel/linux-6.8.0/tools/objtool/fixdep-in.o  /home/ProyectoFinal/ProyectoUnico_VS12026/Kernel/linux-6.8.0/tools/objtool/fixdep.o

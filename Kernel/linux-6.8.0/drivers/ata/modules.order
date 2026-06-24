@@ -1,0 +1,7 @@
+drivers/ata/ahci.o
+drivers/ata/libahci.o
+drivers/ata/acard-ahci.o
+drivers/ata/ahci_platform.o
+drivers/ata/libahci_platform.o
+drivers/ata/ahci_dwc.o
+drivers/ata/pata_acpi.o

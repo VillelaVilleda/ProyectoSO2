@@ -1,0 +1,12 @@
+!<thin>
+//                                              102       `
+x86/amd/wbrf.o/
+x86/intel/turbo_max_3.o/
+x86/intel_scu_ipc.o/
+x86/intel_scu_pcidrv.o/
+x86/pmc_atom.o/
+/0              0           0     0     644     200720    `
+/16             0           0     0     644     76912     `
+/41             0           0     0     644     252488    `
+/62             0           0     0     644     183048    `
+/86             0           0     0     644     243208    `

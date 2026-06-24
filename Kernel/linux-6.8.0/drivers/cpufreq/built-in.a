@@ -1,0 +1,36 @@
+!<thin>
+//                                              318       `
+cpufreq.o/
+freq_table.o/
+cpufreq_stats.o/
+cpufreq_performance.o/
+cpufreq_powersave.o/
+cpufreq_userspace.o/
+cpufreq_ondemand.o/
+cpufreq_conservative.o/
+cpufreq_governor.o/
+cpufreq_governor_attr_set.o/
+acpi-cpufreq.o/
+amd-pstate.o/
+amd-pstate-trace.o/
+powernow-k8.o/
+pcc-cpufreq.o/
+speedstep-centrino.o/
+intel_pstate.o/
+/0              0           0     0     644     791408    `
+/11             0           0     0     644     195840    `
+/25             0           0     0     644     182920    `
+/42             0           0     0     644     156072    `
+/65             0           0     0     644     155328    `
+/86             0           0     0     644     174768    `
+/107            0           0     0     644     253168    `
+/127            0           0     0     644     192248    `
+/151            0           0     0     644     232080    `
+/171            0           0     0     644     157016    `
+/200            0           0     0     644     385272    `
+/216            0           0     0     644     486640    `
+/230            0           0     0     644     265040    `
+/250            0           0     0     644     397136    `
+/265            0           0     0     644     264656    `
+/280            0           0     0     644     203872    `
+/302            0           0     0     644     708016    `

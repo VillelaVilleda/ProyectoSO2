@@ -1,0 +1,1 @@
+/home/ProyectoFinal/ProyectoUnico_VS12026/Kernel/linux-6.8.0/scripts/gdb/vmlinux-gdb.py

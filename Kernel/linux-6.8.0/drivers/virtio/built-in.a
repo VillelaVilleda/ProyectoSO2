@@ -1,0 +1,24 @@
+!<thin>
+//                                              218       `
+virtio.o/
+virtio_ring.o/
+virtio_anchor.o/
+virtio_pci_modern_dev.o/
+virtio_pci_legacy_dev.o/
+virtio_mmio.o/
+virtio_pci_modern.o/
+virtio_pci_common.o/
+virtio_pci_legacy.o/
+virtio_pci_admin_legacy_io.o/
+virtio_balloon.o/
+/0              0           0     0     644     255480    `
+/10             0           0     0     644     584512    `
+/25             0           0     0     644     168040    `
+/42             0           0     0     644     260608    `
+/67             0           0     0     644     199768    `
+/92             0           0     0     644     309280    `
+/107            0           0     0     644     306496    `
+/128            0           0     0     644     299640    `
+/149            0           0     0     644     206248    `
+/170            0           0     0     644     214432    `
+/200            0           0     0     644     465384    `

@@ -1,0 +1,11 @@
+!<thin>
+//                                              60        `
+smack_lsm.o/
+smack_access.o/
+smackfs.o/
+smack_netfilter.o/
+
+/0              0           0     0     644     1037616   `
+/13             0           0     0     644     485104    `
+/29             0           0     0     644     720264    `
+/40             0           0     0     644     464384    `

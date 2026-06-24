@@ -1,0 +1,33 @@
+!<thin>
+//                                              240       `
+pci_hotplug_core.o/
+cpci_hotplug_core.o/
+cpci_hotplug_pci.o/
+acpi_pcihp.o/
+pciehp_core.o/
+pciehp_ctrl.o/
+pciehp_pci.o/
+pciehp_hpc.o/
+shpchp_core.o/
+shpchp_ctrl.o/
+shpchp_pci.o/
+shpchp_sysfs.o/
+shpchp_hpc.o/
+acpiphp_core.o/
+acpiphp_glue.o/
+
+/0              0           0     0     644     255840    `
+/20             0           0     0     644     291624    `
+/41             0           0     0     644     205648    `
+/61             0           0     0     644     219488    `
+/75             0           0     0     644     236080    `
+/90             0           0     0     644     253256    `
+/105            0           0     0     644     210000    `
+/119            0           0     0     644     352968    `
+/133            0           0     0     644     264160    `
+/148            0           0     0     644     298392    `
+/163            0           0     0     644     206840    `
+/177            0           0     0     644     203440    `
+/193            0           0     0     644     308312    `
+/207            0           0     0     644     228368    `
+/223            0           0     0     644     367120    `

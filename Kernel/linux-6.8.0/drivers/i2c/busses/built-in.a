@@ -1,0 +1,11 @@
+!<thin>
+//                                              104       `
+i2c-designware-common.o/
+i2c-designware-master.o/
+i2c-designware-platdrv.o/
+i2c-designware-baytrail.o/
+
+/0              0           0     0     644     338568    `
+/25             0           0     0     644     336912    `
+/50             0           0     0     644     327072    `
+/76             0           0     0     644     239536    `

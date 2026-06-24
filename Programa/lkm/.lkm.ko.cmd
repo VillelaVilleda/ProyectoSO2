@@ -1,0 +1,1 @@
+savedcmd_/home/ProyectoFinal/ProyectoUnico_VS12026/Programa/lkm/lkm.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/lkm/lkm.ko /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/lkm/lkm.o /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/lkm/lkm.mod.o

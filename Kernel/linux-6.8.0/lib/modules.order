@@ -1,0 +1,2 @@
+lib/libcrc32c.o
+lib/raid6/raid6_pq.o

@@ -1,0 +1,3 @@
+drivers/hid/hid.o
+drivers/hid/hid-generic.o
+drivers/hid/usbhid/usbhid.o

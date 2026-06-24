@@ -3,223 +3,246 @@
 
 ---
 
-## 1. Requisitos previos
-
-- Linux Mint / Ubuntu 24 con kernel `6.8.12-LabSO2-201944260` instalado
-- Node.js v20+ instalado
-- Usuario perteneciente al grupo `admin_user` o `common_user`
+## Tabla de Contenidos
+1. [Requisitos previos](#1-requisitos-previos)
+2. [Arranque del sistema](#2-arranque-del-sistema)
+3. [Inicio de sesión](#3-inicio-de-sesión)
+4. [Pestañas del dashboard](#4-pestañas-del-dashboard)
+5. [Gestión de usuarios](#5-gestión-de-usuarios)
+6. [Probar detección de amenazas](#6-probar-detección-de-amenazas)
+7. [Apagar el sistema](#7-apagar-el-sistema)
+8. [Solución de problemas](#8-solución-de-problemas)
+9. [Imágenes requeridas](#9-imágenes-requeridas)
 
 ---
 
-## 2. Arranque del sistema
+# 1. Requisitos previos
 
-### 2.1 Cargar el módulo del kernel (LKM)
+- Linux Mint / Ubuntu 24 con kernel `6.8.12-LabSO2-201944260`
+- Node.js v20+ instalado (probado con v20.11.0)
+- Usuario perteneciente al grupo `admin_user` o `common_user`
+- Puerto `8080` libre (para el daemon) y `5173` libre (para el dashboard)
+- Directorio de monitoreo creado: `/home/jose/monitor_so2/`
+
+```bash
+mkdir -p /home/jose/monitor_so2/
+```
+
+# 2. Arranque del sistema
+
+## 2.1 Cargar el módulo del kernel (LKM)
 
 ```bash
 sudo insmod /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/lkm/lkm.ko
-```
-
-Verificar que cargó correctamente:
-```bash
 dmesg | tail -5
 ```
-
 Debe mostrar:
+
+```text
 LKM_SO2: kprobe [security_inode_create] OK
-
 LKM_SO2: kprobe [vfs_write] OK
-
 LKM_SO2: kprobe [security_inode_rename] OK
-
 LKM_SO2: iniciado. Monitoreando: /home/jose/monitor_so2
-### 2.2 Iniciar el daemon
+```
 
+## 2.2 Iniciar el daemon
 ```bash
 sudo /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/daemon/daemon_so2
-```
-
-Verificar que está corriendo:
-```bash
 ps aux | grep daemon_so2
-tail -5 /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/daemon/daemon.log
+```
+Debe mostrar o similar:
+```text
+root        4710  0.0  0.0 225004  1992 ?        Ssl  09:07   0:00 ./daemon_so2
 ```
 
-### 2.3 Iniciar el dashboard
+log /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/daemon/daemon.log
 
+![log de el daemon](../Imagenes/daemon_log.png)
+
+## 2.3 Iniciar el dashboard
 ```bash
 cd /home/ProyectoFinal/ProyectoUnico_VS12026/Dashboard
 npm run dev
 ```
-
 Acceder desde el navegador en:
-http://192.168.245.128:5173
----
 
-## 3. Inicio de sesión
+Local: http://localhost:5173
 
-Al abrir el dashboard se presenta la pantalla de login.
+Desde otro equipo: http://192.168.245.128:5173/
 
-**Campos requeridos:**
-- Usuario: nombre de usuario del sistema Linux
-- Contraseña: contraseña del usuario
 
-**Roles disponibles:**
+# 3. Inicio de sesión
 
-| Rol | Grupo del sistema | Acceso |
-|-----|------------------|--------|
-| Administrador | `admin_user` | Acceso completo |
-| Usuario común | `common_user` | Solo lectura |
+![login en entorno grafico](../Imagenes/login.png)
 
-> Si el usuario no pertenece a ningún grupo, el acceso es denegado.
+Roles disponibles:
 
-**Usuarios de prueba:**
-- `admin_so2` / `admin` → rol administrador
-- `user_so2` / `user` → rol usuario común
+Rol	Grupo del sistema	Acceso
 
----
+Administrador	admin_user	Acceso completo
 
-## 4. Pestañas del dashboard
+Usuario común	common_user	Solo lectura
 
-### 4.1 Métricas del sistema
 
-Muestra 4 gráficas actualizadas en tiempo real:
+Usuarios de prueba:
 
-| Gráfica | Descripción |
-|---------|-------------|
-| Memoria Libre vs Caché vs Usada | Estado de la RAM en KB |
-| Swap Usada en el tiempo | Uso de memoria de intercambio |
-| Páginas Activas vs Inactivas | Estado de páginas de memoria |
-| Fallos de Página Menores vs Mayores | Estadísticas de page faults |
+admin_so2 / admin → rol administrador
 
-También muestra una tabla con el **top 20 procesos** con mayor consumo de memoria.
+user_so2 / user → rol usuario común
 
-**Controles exclusivos del administrador:**
-- Botón **⏸ Desactivar Monitoreo** / **▶ Activar Monitoreo**: pausa o reanuda la recolección de métricas
+Si el usuario no pertenece a ningún grupo, el acceso es denegado aunque la contraseña sea correcta.
 
-### 4.2 Procesos
 
-Lista todos los procesos activos con PID, nombre y porcentaje de memoria.
+# 4. Pestañas del dashboard
 
-**Controles exclusivos del administrador:**
+## 4.1 Métricas del sistema
 
-| Control | Función |
-|---------|---------|
-| Campo PID + botón **Info PID** | Obtiene información detallada de un proceso por su PID |
-| Campo PID + botón **Kill PID** | Termina un proceso (muestra confirmación antes de ejecutar) |
-| Botón **⏸ Desactivar Escaneo** | Pausa la actualización de la lista de procesos |
+usuario admin
 
-> Al hacer Kill de un proceso aparece un cuadro de confirmación. Confirmar solo si está seguro, ya que puede desestabilizar el sistema.
+![metricas en entorno grafico administrador](../Imagenes/dashboard_admin_metricas.png) 
 
-### 4.3 Archivos
 
-Muestra todos los archivos detectados por el LKM en el directorio monitoreado (`/home/jose/monitor_so2`), con su estado (BENIGNO o INFECTADO) y timestamp.
+usuario comun
 
-**Controles exclusivos del administrador:**
+![metricas en entorno grafico usuario comun](../Imagenes/dashboard_user_metricas.png)
 
-| Control | Función |
-|---------|---------|
-| Campo ruta + botón **🔒 Cuarentena** | Bloquea el archivo cambiando permisos a 0000 |
-| Botón **↺ Reload Blacklist** | Recarga la blacklist desde el archivo en disco |
-| Botón **⬆ Subir blacklist.json** | Sube una nueva blacklist en formato JSON validado |
-| Botón **⏸ Desactivar Escaneo** | Pausa la detección de nuevos archivos |
 
-**Formato requerido para subir blacklist.json:**
-```json
+Muestra 4 gráficas actualizadas cada 3 segundos:
+
+Gráfica	Descripción
+
+Memoria Libre vs Caché vs Usada	Estado de la RAM en KB
+
+Swap Usada en el tiempo	Uso de memoria de intercambio
+
+Páginas Activas vs Inactivas	Estado de páginas de memoria
+
+Fallos de Página Menores vs Mayores	Estadísticas de page faults
+
+También muestra una tabla con el top 20 procesos con mayor consumo de memoria, ordenados de mayor a menor.
+
+
+## 4.2 Procesos
+
+usuario admin
+
+![lista de procesos en entorno grafico administrador](../Imagenes/dashboard_admin_procesos.png)
+
+usuario comun
+
+![lista de procesos en entorno grafico usuario comun](../Imagenes/dashboard_user_procesos.png)
+
+
+Controles exclusivos del administrador:
+
+Control	Función
+Campo PID + Info PID	Obtiene información de un proceso por PID
+
+![informacion de proceso especifico en entorno grafico](../Imagenes/info_PID.png)
+
+Campo PID + Kill PID	Termina un proceso con confirmación previa
+
+![eliminar proceso especifico en entorno grafico](../Imagenes/kill_confirmacion.png)
+
+⏸ Desactivar Escaneo	Pausa la actualización de procesos
+
+
+## 4.3 Archivos
+
+usuario admin
+
+![lista de archivos en entorno grafico administrador](../Imagenes/dashboard_admin_archivos.png)
+
+usuario comun
+
+![lista de archivos en entorno grafico usuario comun](../Imagenes/dashboard_user_archivos.png)
+
+
+Controles exclusivos del administrador:
+
+Control	Función
+
+Campo ruta + 🔒 Cuarentena	Bloquea el archivo con permisos 0000
+
+↺ Reload Blacklist	Recarga la blacklist desde disco
+
+⬆ Subir blacklist.json	Sube una nueva blacklist validada
+
+⏸ Desactivar Escaneo	Pausa la detección de nuevos archivos
+
+
+Formato requerido para subir blacklist.json:
+
+json
 {
   "NombreAmenaza": {
-    "hash": "HASH_SHA256_EN_MAYUSCULAS_64_CHARS",
+    "hash": "HASH_SHA256_64_CHARS_MAYUSCULAS",
     "descripcion": "Descripción de la amenaza"
   }
 }
-```
 
-### 4.4 Alertas
+![confirmacion cuarentena entorno grafico](../Imagenes/cuarentena_confirmacion.png)
 
-Panel con todas las alertas generadas por el sistema, ordenadas de más reciente a más antigua.
 
-**Código de colores:**
+## 4.4 Alertas
 
-| Color | Severidad | Ejemplos |
-|-------|-----------|---------|
-| 🟢 Verde | LOW | Archivo creado, login exitoso, monitoreo activado |
-| 🟡 Amarillo | MEDIUM | Login fallido, proceso matado, blacklist actualizada |
-| 🔴 Rojo | HIGH | Hash malicioso detectado, archivo en cuarentena |
+![alertas en entorno grafico](../Imagenes/alertas.png)
 
-Usar el selector **"Todas / LOW / MEDIUM / HIGH"** para filtrar por severidad.
 
-### 4.5 Amenazas
+Código de colores:
 
-Sección exclusiva que muestra los archivos cuyo hash coincidió con la blacklist.
+Color	Severidad	Ejemplos
+
+🟢 Verde	LOW	Archivo creado, login exitoso
+
+🟡 Amarillo	MEDIUM	Login fallido, proceso matado
+
+🔴 Rojo	HIGH	Hash malicioso, archivo en cuarentena
+
+## 4.5 Amenazas
+
+![amenazas en entorno grafico](../Imagenes/amenazas.png)
+
 
 Cada amenaza muestra:
-- **Firma**: nombre de la amenaza según la blacklist
-- **Archivo afectado**: ruta completa del archivo malicioso
-- **Descripción**: descripción de la amenaza
-- **Fecha**: timestamp de detección
 
-### 4.6 Cuarentena (solo administrador)
+Firma: nombre de la amenaza según la blacklist
 
-Lista todos los archivos que han sido puestos en cuarentena, con su ruta y fecha de bloqueo. Los archivos en cuarentena tienen permisos `0000` y no pueden ser leídos ni ejecutados.
+Archivo afectado: ruta completa
 
----
+Descripción: descripción de la amenaza
 
-## 5. Gestión de usuarios
+Fecha: timestamp de detección
 
-### 5.1 Agregar nuevo usuario en tiempo de ejecución
 
-Sin necesidad de reiniciar el daemon, ejecutar:
+4.6 Cuarentena (solo administrador)
+
+![cuarentena en entorno grafico](../Imagenes/cuarentena.png)
+
+
+Lista todos los archivos en cuarentena con su ruta y fecha. Esta pestaña solo aparece para administradores.
+
+# 5. Gestión de usuarios
+
+Para agregar un nuevo usuario sin reiniciar el daemon:
 
 ```bash
 sudo /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/daemon/adduser.sh <usuario> <admin|common>
 ```
+Ejemplos:
 
-**Ejemplo — crear usuario administrador:**
+## Crear administrador
 ```bash
 sudo /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/daemon/adduser.sh juan admin
 ```
 
-**Ejemplo — crear usuario común:**
+## Crear usuario común
 ```bash
 sudo /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/daemon/adduser.sh maria common
 ```
 
-El usuario queda disponible para login inmediatamente.
-
----
-
-## 6. Probar detección de amenazas
-
-Los archivos de prueba están en:
-Programa/archivos_prueba/
-Para simular una amenaza:
+# 6. Probar detección de amenazas
 ```bash
-cp Programa/archivos_prueba/Simulated.Ransomware.Encryptor.txt /home/jose/monitor_so2/
+cp /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/archivos_prueba/Simulated.Ransomware.Encryptor.txt /home/jose/monitor_so2/
 ```
-
-En 3-5 segundos aparecerá en la pestaña **Archivos** (estado INFECTADO), en **Alertas** (HIGH) y en **Amenazas**.
-
----
-
-## 7. Apagar el sistema
-
-```bash
-# Detener el daemon
-sudo kill $(pgrep daemon_so2)
-
-# Descargar el LKM
-sudo rmmod lkm
-
-# Detener el dashboard (Ctrl+C en la terminal donde corre npm)
-```
-
----
-
-## 8. Solución de problemas
-
-| Problema | Solución |
-|---------|---------|
-| Login queda en "verificando..." | Verificar que el daemon está corriendo: `ps aux | grep daemon_so2` |
-| No aparecen archivos analizados | Verificar que el LKM está cargado: `lsmod | grep lkm` |
-| Dashboard no carga | Verificar que Vite está corriendo y usar la IP de la VM, no localhost |
-| Error 403 en petición | El token expiró o no tiene permisos. Volver a hacer login |
-| Daemon no arranca | Puerto 8080 ocupado: `sudo fuser -k 8080/tcp` y reintentar |
+En 3-5 segundos aparecerá en Archivos (estado INFECTADO), Alertas (HIGH) y Amenazas.

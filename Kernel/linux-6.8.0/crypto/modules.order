@@ -1,0 +1,11 @@
+crypto/blake2b_generic.o
+crypto/cryptd.o
+crypto/xxhash_generic.o
+crypto/polyval-generic.o
+crypto/xor.o
+crypto/async_tx/async_tx.o
+crypto/async_tx/async_memcpy.o
+crypto/async_tx/async_xor.o
+crypto/async_tx/async_pq.o
+crypto/async_tx/async_raid6_recov.o
+crypto/crypto_simd.o

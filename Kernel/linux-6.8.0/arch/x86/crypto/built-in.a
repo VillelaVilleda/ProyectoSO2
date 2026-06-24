@@ -1,0 +1,18 @@
+!<thin>
+//                                              158       `
+sha512-ssse3-asm.o/
+sha512-avx-asm.o/
+sha512-avx2-asm.o/
+sha512_ssse3_glue.o/
+blake2s-core.o/
+blake2s-glue.o/
+crc32c-intel_glue.o/
+crc32c-pcl-intel-asm_64.o/
+/0              0           0     0     644     18336     `
+/20             0           0     0     644     18328     `
+/38             0           0     0     644     7968      `
+/57             0           0     0     644     236584    `
+/78             0           0     0     644     5856      `
+/94             0           0     0     644     24648     `
+/110            0           0     0     644     189608    `
+/131            0           0     0     644     13216     `

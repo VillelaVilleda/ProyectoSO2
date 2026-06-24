@@ -1,0 +1,10 @@
+sound/core/snd.o
+sound/core/snd-timer.o
+sound/core/snd-hrtimer.o
+sound/core/snd-pcm.o
+sound/core/snd-seq-device.o
+sound/core/snd-rawmidi.o
+sound/core/seq/snd-seq.o
+sound/core/seq/snd-seq-dummy.o
+sound/core/seq/snd-seq-midi.o
+sound/core/seq/snd-seq-midi-event.o

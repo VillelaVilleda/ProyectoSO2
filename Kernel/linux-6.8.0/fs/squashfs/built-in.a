@@ -1,0 +1,51 @@
+!<thin>
+//                                              316       `
+block.o/
+cache.o/
+dir.o/
+export.o/
+file.o/
+fragment.o/
+id.o/
+inode.o/
+namei.o/
+super.o/
+symlink.o/
+decompressor.o/
+page_actor.o/
+file_direct.o/
+decompressor_single.o/
+decompressor_multi.o/
+decompressor_multi_percpu.o/
+xattr.o/
+xattr_id.o/
+lz4_wrapper.o/
+lzo_wrapper.o/
+xz_wrapper.o/
+zlib_wrapper.o/
+zstd_wrapper.o/
+
+/0              0           0     0     644     260416    `
+/9              0           0     0     644     178848    `
+/18             0           0     0     644     144664    `
+/25             0           0     0     644     146048    `
+/35             0           0     0     644     291400    `
+/43             0           0     0     644     125616    `
+/55             0           0     0     644     129944    `
+/61             0           0     0     644     190176    `
+/70             0           0     0     644     168848    `
+/79             0           0     0     644     288536    `
+/88             0           0     0     644     171456    `
+/99             0           0     0     644     185752    `
+/115            0           0     0     644     192544    `
+/129            0           0     0     644     178328    `
+/144            0           0     0     644     183768    `
+/167            0           0     0     644     201792    `
+/189            0           0     0     644     189520    `
+/218            0           0     0     644     190192    `
+/227            0           0     0     644     127056    `
+/239            0           0     0     644     196632    `
+/254            0           0     0     644     194688    `
+/269            0           0     0     644     199584    `
+/283            0           0     0     644     190584    `
+/299            0           0     0     644     194704    `

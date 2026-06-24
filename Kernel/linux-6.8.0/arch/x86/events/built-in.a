@@ -1,0 +1,48 @@
+!<thin>
+//                                              314       `
+core.o/
+probe.o/
+utils.o/
+amd/core.o/
+amd/lbr.o/
+amd/brs.o/
+amd/ibs.o/
+amd/iommu.o/
+msr.o/
+intel/core.o/
+intel/bts.o/
+intel/ds.o/
+intel/knc.o/
+intel/lbr.o/
+intel/p4.o/
+intel/p6.o/
+intel/pt.o/
+intel/uncore.o/
+intel/uncore_nhmex.o/
+intel/uncore_snb.o/
+intel/uncore_snbep.o/
+intel/uncore_discovery.o/
+zhaoxin/core.o/
+/0              0           0     0     644     766152    `
+/8              0           0     0     644     88624     `
+/17             0           0     0     644     227888    `
+/26             0           0     0     644     439144    `
+/38             0           0     0     644     288520    `
+/49             0           0     0     644     273976    `
+/60             0           0     0     644     418208    `
+/71             0           0     0     644     272816    `
+/84             0           0     0     644     263848    `
+/91             0           0     0     644     1098232   `
+/105            0           0     0     644     325352    `
+/118            0           0     0     644     539592    `
+/130            0           0     0     644     280168    `
+/143            0           0     0     644     456160    `
+/156            0           0     0     644     376576    `
+/168            0           0     0     644     263584    `
+/180            0           0     0     644     486272    `
+/192            0           0     0     644     559384    `
+/208            0           0     0     644     408008    `
+/230            0           0     0     644     367024    `
+/250            0           0     0     644     808000    `
+/272            0           0     0     644     330264    `
+/298            0           0     0     644     317768    `

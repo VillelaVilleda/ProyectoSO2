@@ -1,0 +1,1 @@
+savedcmd_drivers/message/fusion/mptfc.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o drivers/message/fusion/mptfc.ko drivers/message/fusion/mptfc.o drivers/message/fusion/mptfc.mod.o

@@ -1,0 +1,21 @@
+!<thin>
+//                                              134       `
+cpuidle.o/
+driver.o/
+governor.o/
+sysfs.o/
+governors/ladder.o/
+governors/menu.o/
+governors/teo.o/
+governors/haltpoll.o/
+poll_state.o/
+
+/0              0           0     0     644     387272    `
+/11             0           0     0     644     178864    `
+/21             0           0     0     644     175648    `
+/33             0           0     0     644     240632    `
+/42             0           0     0     644     38832     `
+/62             0           0     0     644     51440     `
+/80             0           0     0     644     65016     `
+/97             0           0     0     644     251176    `
+/119            0           0     0     644     80048     `

@@ -1,0 +1,23 @@
+!<thin>
+//                                              152       `
+regmap.o/
+regcache.o/
+regcache-rbtree.o/
+regcache-flat.o/
+regcache-maple.o/
+regmap-debugfs.o/
+regmap-i2c.o/
+regmap-spi.o/
+regmap-mmio.o/
+regmap-irq.o/
+
+/0              0           0     0     644     981040    `
+/10             0           0     0     644     310928    `
+/22             0           0     0     644     226000    `
+/41             0           0     0     644     184864    `
+/58             0           0     0     644     218656    `
+/76             0           0     0     644     272768    `
+/94             0           0     0     644     293312    `
+/108            0           0     0     644     233752    `
+/122            0           0     0     644     256192    `
+/137            0           0     0     644     294824    `

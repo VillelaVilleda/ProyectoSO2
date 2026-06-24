@@ -1,0 +1,1 @@
+savedcmd_drivers/ata/modules.order := {   echo drivers/ata/ahci.o;   echo drivers/ata/libahci.o;   echo drivers/ata/acard-ahci.o;   echo drivers/ata/ahci_platform.o;   echo drivers/ata/libahci_platform.o;   echo drivers/ata/ahci_dwc.o;   echo drivers/ata/pata_acpi.o; :; } > drivers/ata/modules.order

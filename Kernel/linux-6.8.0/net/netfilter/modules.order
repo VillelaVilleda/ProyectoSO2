@@ -1,0 +1,5 @@
+net/netfilter/nfnetlink.o
+net/netfilter/nfnetlink_hook.o
+net/netfilter/nf_tables.o
+net/netfilter/x_tables.o
+net/netfilter/xt_tcpudp.o

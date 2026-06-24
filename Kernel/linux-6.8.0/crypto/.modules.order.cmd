@@ -1,0 +1,1 @@
+savedcmd_crypto/modules.order := {   cat crypto/asymmetric_keys/modules.order;   echo crypto/blake2b_generic.o;   echo crypto/cryptd.o;   echo crypto/xxhash_generic.o;   echo crypto/polyval-generic.o;   echo crypto/xor.o;   cat crypto/async_tx/modules.order;   echo crypto/crypto_simd.o; :; } > crypto/modules.order

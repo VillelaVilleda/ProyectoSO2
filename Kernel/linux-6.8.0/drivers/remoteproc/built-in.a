@@ -1,0 +1,17 @@
+!<thin>
+//                                              150       `
+remoteproc_core.o/
+remoteproc_coredump.o/
+remoteproc_debugfs.o/
+remoteproc_sysfs.o/
+remoteproc_virtio.o/
+remoteproc_elf_loader.o/
+remoteproc_cdev.o/
+
+/0              0           0     0     644     485176    `
+/19             0           0     0     644     272424    `
+/42             0           0     0     644     234032    `
+/64             0           0     0     644     201864    `
+/84             0           0     0     644     282384    `
+/105            0           0     0     644     223080    `
+/130            0           0     0     644     201072    `

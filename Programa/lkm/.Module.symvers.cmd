@@ -1,0 +1,1 @@
+savedcmd_/home/ProyectoFinal/ProyectoUnico_VS12026/Programa/lkm/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/lkm/Module.symvers -T /home/ProyectoFinal/ProyectoUnico_VS12026/Programa/lkm/modules.order -i Module.symvers -e 

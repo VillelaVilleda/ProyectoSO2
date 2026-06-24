@@ -1,0 +1,46 @@
+!<thin>
+//                                              318       `
+generic_mpih-lshift.o/
+generic_mpih-mul1.o/
+generic_mpih-mul2.o/
+generic_mpih-mul3.o/
+generic_mpih-rshift.o/
+generic_mpih-sub1.o/
+generic_mpih-add1.o/
+ec.o/
+mpicoder.o/
+mpi-add.o/
+mpi-bit.o/
+mpi-cmp.o/
+mpi-sub-ui.o/
+mpi-div.o/
+mpi-inv.o/
+mpi-mod.o/
+mpi-mul.o/
+mpih-cmp.o/
+mpih-div.o/
+mpih-mul.o/
+mpi-pow.o/
+mpiutil.o/
+/0              0           0     0     644     14808     `
+/23             0           0     0     644     12504     `
+/44             0           0     0     644     12616     `
+/65             0           0     0     644     12624     `
+/86             0           0     0     644     14752     `
+/109            0           0     0     644     10600     `
+/130            0           0     0     644     10616     `
+/151            0           0     0     644     261024    `
+/157            0           0     0     644     212368    `
+/169            0           0     0     644     42064     `
+/180            0           0     0     644     43072     `
+/191            0           0     0     644     28952     `
+/202            0           0     0     644     26872     `
+/216            0           0     0     644     30168     `
+/227            0           0     0     644     36552     `
+/238            0           0     0     644     27000     `
+/249            0           0     0     644     29432     `
+/260            0           0     0     644     10424     `
+/272            0           0     0     644     62496     `
+/284            0           0     0     644     53136     `
+/296            0           0     0     644     52416     `
+/307            0           0     0     644     59744     `

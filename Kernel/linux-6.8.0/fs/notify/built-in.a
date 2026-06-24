@@ -1,0 +1,23 @@
+!<thin>
+//                                              174       `
+fsnotify.o/
+notification.o/
+group.o/
+mark.o/
+fdinfo.o/
+dnotify/dnotify.o/
+inotify/inotify_fsnotify.o/
+inotify/inotify_user.o/
+fanotify/fanotify.o/
+fanotify/fanotify_user.o/
+
+/0              0           0     0     644     271096    `
+/12             0           0     0     644     213032    `
+/28             0           0     0     644     257192    `
+/37             0           0     0     644     340032    `
+/45             0           0     0     644     159640    `
+/55             0           0     0     644     207984    `
+/74             0           0     0     644     166224    `
+/102            0           0     0     644     398896    `
+/126            0           0     0     644     336712    `
+/147            0           0     0     644     536032    `

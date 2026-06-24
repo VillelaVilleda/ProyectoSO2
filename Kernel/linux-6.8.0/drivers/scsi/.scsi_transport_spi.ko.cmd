@@ -1,0 +1,1 @@
+savedcmd_drivers/scsi/scsi_transport_spi.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o drivers/scsi/scsi_transport_spi.ko drivers/scsi/scsi_transport_spi.o drivers/scsi/scsi_transport_spi.mod.o

@@ -1,0 +1,7 @@
+!<thin>
+//                                              50        `
+bpf/hid_bpf_dispatch.o/
+bpf/hid_bpf_jmp_table.o/
+
+/0              0           0     0     644     442992    `
+/24             0           0     0     644     491112    `

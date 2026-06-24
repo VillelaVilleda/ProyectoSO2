@@ -1,0 +1,1 @@
+savedcmd_drivers/hid/modules.order := {   cat drivers/hid/bpf/modules.order;   echo drivers/hid/hid.o;   echo drivers/hid/hid-generic.o;   cat drivers/hid/usbhid/modules.order; :; } > drivers/hid/modules.order

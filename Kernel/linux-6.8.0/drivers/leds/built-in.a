@@ -1,0 +1,15 @@
+!<thin>
+//                                              114       `
+led-core.o/
+led-class.o/
+led-triggers.o/
+trigger/ledtrig-disk.o/
+trigger/ledtrig-cpu.o/
+trigger/ledtrig-panic.o/
+
+/0              0           0     0     644     268608    `
+/12             0           0     0     644     253992    `
+/25             0           0     0     644     242680    `
+/41             0           0     0     644     164816    `
+/65             0           0     0     644     193552    `
+/88             0           0     0     644     171896    `

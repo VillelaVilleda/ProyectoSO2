@@ -1,0 +1,112 @@
+!<thin>
+//                                              890       `
+common/common.o/
+common/debug.o/
+common/led.o/
+core/usb.o/
+core/hub.o/
+core/hcd.o/
+core/urb.o/
+core/message.o/
+core/driver.o/
+core/config.o/
+core/file.o/
+core/buffer.o/
+core/sysfs.o/
+core/endpoint.o/
+core/devio.o/
+core/notify.o/
+core/generic.o/
+core/quirks.o/
+core/devices.o/
+core/phy.o/
+core/port.o/
+core/hcd-pci.o/
+core/usb-acpi.o/
+dwc2/core.o/
+dwc2/core_intr.o/
+dwc2/platform.o/
+dwc2/drd.o/
+dwc2/params.o/
+dwc2/hcd.o/
+dwc2/hcd_intr.o/
+dwc2/hcd_queue.o/
+dwc2/hcd_ddma.o/
+dwc2/debugfs.o/
+host/pci-quirks.o/
+host/ehci-hcd.o/
+host/ehci-pci.o/
+host/ehci-platform.o/
+host/ohci-hcd.o/
+host/ohci-pci.o/
+host/ohci-platform.o/
+host/uhci-hcd.o/
+host/xhci.o/
+host/xhci-mem.o/
+host/xhci-ext-caps.o/
+host/xhci-ring.o/
+host/xhci-hub.o/
+host/xhci-dbg.o/
+host/xhci-trace.o/
+host/xhci-dbgcap.o/
+host/xhci-dbgtty.o/
+host/xhci-debugfs.o/
+host/xhci-pci.o/
+early/ehci-dbgp.o/
+early/xhci-dbc.o/
+roles/class.o/
+/0              0           0     0     644     261056    `
+/17             0           0     0     644     31904     `
+/33             0           0     0     644     165776    `
+/47             0           0     0     644     375424    `
+/59             0           0     0     644     1043248   `
+/71             0           0     0     644     608384    `
+/83             0           0     0     644     343032    `
+/95             0           0     0     644     489384    `
+/111            0           0     0     644     375008    `
+/126            0           0     0     644     288912    `
+/141            0           0     0     644     190560    `
+/154            0           0     0     644     227312    `
+/169            0           0     0     644     386608    `
+/183            0           0     0     644     201224    `
+/200            0           0     0     644     682768    `
+/214            0           0     0     644     183080    `
+/229            0           0     0     644     199304    `
+/245            0           0     0     644     217928    `
+/260            0           0     0     644     229760    `
+/276            0           0     0     644     259184    `
+/288            0           0     0     644     310536    `
+/301            0           0     0     644     302464    `
+/317            0           0     0     644     239216    `
+/334            0           0     0     644     528736    `
+/347            0           0     0     644     482664    `
+/365            0           0     0     644     383056    `
+/382            0           0     0     644     312016    `
+/394            0           0     0     644     373896    `
+/409            0           0     0     644     1267992   `
+/421            0           0     0     644     553728    `
+/438            0           0     0     644     418320    `
+/456            0           0     0     644     385232    `
+/473            0           0     0     644     319664    `
+/489            0           0     0     644     316568    `
+/508            0           0     0     644     1221488   `
+/525            0           0     0     644     247240    `
+/542            0           0     0     644     350272    `
+/564            0           0     0     644     790040    `
+/581            0           0     0     644     252976    `
+/598            0           0     0     644     301784    `
+/620            0           0     0     644     656048    `
+/637            0           0     0     644     1122528   `
+/650            0           0     0     644     626904    `
+/667            0           0     0     644     230232    `
+/689            0           0     0     644     929808    `
+/707            0           0     0     644     521936    `
+/724            0           0     0     644     205912    `
+/741            0           0     0     644     787160    `
+/760            0           0     0     644     452488    `
+/780            0           0     0     644     339440    `
+/800            0           0     0     644     348352    `
+/821            0           0     0     644     409032    `
+/838            0           0     0     644     303848    `
+/857            0           0     0     644     327624    `
+/875            0           0     0     644     221048    `

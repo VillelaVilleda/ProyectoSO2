@@ -1,0 +1,83 @@
+!<thin>
+//                                              868       `
+aperture.o/
+screen_info_generic.o/
+screen_info_pci.o/
+cmdline.o/
+nomodeset.o/
+hdmi.o/
+console/dummycon.o/
+console/vgacon.o/
+backlight/backlight.o/
+fbdev/core/fb_notify.o/
+fbdev/core/fb_info.o/
+fbdev/core/fbmem.o/
+fbdev/core/fbcmap.o/
+fbdev/core/modedb.o/
+fbdev/core/fbcvt.o/
+fbdev/core/fb_cmdline.o/
+fbdev/core/fb_backlight.o/
+fbdev/core/fbmon.o/
+fbdev/core/fb_defio.o/
+fbdev/core/fb_chrdev.o/
+fbdev/core/fb_procfs.o/
+fbdev/core/fbsysfs.o/
+fbdev/core/fbcon.o/
+fbdev/core/bitblit.o/
+fbdev/core/softcursor.o/
+fbdev/core/tileblit.o/
+fbdev/core/fbcon_rotate.o/
+fbdev/core/fbcon_cw.o/
+fbdev/core/fbcon_ud.o/
+fbdev/core/fbcon_ccw.o/
+fbdev/core/cfbfillrect.o/
+fbdev/core/cfbcopyarea.o/
+fbdev/core/cfbimgblt.o/
+fbdev/core/fb_io_fops.o/
+fbdev/core/sysfillrect.o/
+fbdev/core/syscopyarea.o/
+fbdev/core/sysimgblt.o/
+fbdev/core/fb_sys_fops.o/
+fbdev/imsttfb.o/
+fbdev/asiliantfb.o/
+
+/0              0           0     0     644     270208    `
+/12             0           0     0     644     24536     `
+/35             0           0     0     644     193400    `
+/54             0           0     0     644     34192     `
+/65             0           0     0     644     17232     `
+/78             0           0     0     644     305504    `
+/86             0           0     0     644     214064    `
+/106            0           0     0     644     520336    `
+/124            0           0     0     644     348632    `
+/147            0           0     0     644     27656     `
+/171            0           0     0     644     249784    `
+/193            0           0     0     644     326648    `
+/213            0           0     0     644     303384    `
+/234            0           0     0     644     302336    `
+/255            0           0     0     644     44208     `
+/275            0           0     0     644     24208     `
+/300            0           0     0     644     7432      `
+/327            0           0     0     644     327216    `
+/347            0           0     0     644     315424    `
+/370            0           0     0     644     319888    `
+/394            0           0     0     644     255576    `
+/418            0           0     0     644     299232    `
+/440            0           0     0     644     624800    `
+/460            0           0     0     644     286472    `
+/482            0           0     0     644     256648    `
+/507            0           0     0     644     264512    `
+/530            0           0     0     644     266448    `
+/557            0           0     0     644     287896    `
+/580            0           0     0     644     287376    `
+/603            0           0     0     644     288696    `
+/627            0           0     0     644     335528    `
+/653            0           0     0     644     322512    `
+/679            0           0     0     644     287368    `
+/703            0           0     0     644     269792    `
+/728            0           0     0     644     298624    `
+/754            0           0     0     644     269976    `
+/780            0           0     0     644     273104    `
+/804            0           0     0     644     260320    `
+/830            0           0     0     644     368592    `
+/847            0           0     0     644     341880    `

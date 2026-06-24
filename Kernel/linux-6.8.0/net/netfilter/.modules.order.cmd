@@ -1,0 +1,1 @@
+savedcmd_net/netfilter/modules.order := {   echo net/netfilter/nfnetlink.o;   echo net/netfilter/nfnetlink_hook.o;   echo net/netfilter/nf_tables.o;   echo net/netfilter/x_tables.o;   echo net/netfilter/xt_tcpudp.o; :; } > net/netfilter/modules.order

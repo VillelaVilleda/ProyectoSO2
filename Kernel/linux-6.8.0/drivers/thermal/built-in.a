@@ -1,0 +1,30 @@
+!<thin>
+//                                              256       `
+thermal_core.o/
+thermal_sysfs.o/
+thermal_trip.o/
+thermal_helpers.o/
+thermal_netlink.o/
+thermal_hwmon.o/
+gov_fair_share.o/
+gov_bang_bang.o/
+gov_step_wise.o/
+gov_user_space.o/
+gov_power_allocator.o/
+devfreq_cooling.o/
+intel/therm_throt.o/
+intel/intel_hfi.o/
+/0              0           0     0     644     626016    `
+/16             0           0     0     644     298336    `
+/33             0           0     0     644     185992    `
+/49             0           0     0     644     204440    `
+/68             0           0     0     644     380968    `
+/87             0           0     0     644     212128    `
+/104            0           0     0     644     185800    `
+/122            0           0     0     644     179920    `
+/139            0           0     0     644     199280    `
+/156            0           0     0     644     175696    `
+/174            0           0     0     644     401928    `
+/197            0           0     0     644     229760    `
+/216            0           0     0     644     431456    `
+/237            0           0     0     644     301216    `

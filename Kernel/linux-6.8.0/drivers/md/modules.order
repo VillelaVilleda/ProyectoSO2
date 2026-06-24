@@ -1,0 +1,7 @@
+drivers/md/raid0.o
+drivers/md/raid1.o
+drivers/md/raid10.o
+drivers/md/raid456.o
+drivers/md/dm-mirror.o
+drivers/md/dm-log.o
+drivers/md/dm-region-hash.o

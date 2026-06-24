@@ -1,0 +1,30 @@
+!<thin>
+//                                              240       `
+gpiolib.o/
+gpiolib-devres.o/
+gpiolib-legacy.o/
+gpiolib-cdev.o/
+gpiolib-sysfs.o/
+gpiolib-acpi-core.o/
+gpiolib-acpi-quirks.o/
+gpiolib-swnode.o/
+gpio-mmio.o/
+gpio-crystalcove.o/
+gpio-palmas.o/
+gpio-rc5t583.o/
+gpio-tps6586x.o/
+gpio-tps65910.o/
+/0              0           0     0     644     1053312   `
+/11             0           0     0     644     219744    `
+/29             0           0     0     644     190128    `
+/47             0           0     0     644     598352    `
+/63             0           0     0     644     301672    `
+/80             0           0     0     644     383040    `
+/101            0           0     0     644     180672    `
+/124            0           0     0     644     195472    `
+/142            0           0     0     644     280864    `
+/155            0           0     0     644     235776    `
+/175            0           0     0     644     296952    `
+/190            0           0     0     644     215208    `
+/206            0           0     0     644     196752    `
+/223            0           0     0     644     276224    `

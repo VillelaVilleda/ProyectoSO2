@@ -1,0 +1,12 @@
+net/sched/sch_fq_codel.o
+net/netfilter/nfnetlink.o
+net/netfilter/nfnetlink_hook.o
+net/netfilter/nf_tables.o
+net/netfilter/x_tables.o
+net/netfilter/xt_tcpudp.o
+net/ipv4/netfilter/ip_tables.o
+net/vmw_vsock/vsock.o
+net/vmw_vsock/vmw_vsock_vmci_transport.o
+net/vmw_vsock/vmw_vsock_virtio_transport_common.o
+net/vmw_vsock/vsock_loopback.o
+net/qrtr/qrtr.o

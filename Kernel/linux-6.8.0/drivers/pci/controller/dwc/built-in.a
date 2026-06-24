@@ -1,0 +1,11 @@
+!<thin>
+//                                              90        `
+pcie-designware.o/
+pcie-designware-host.o/
+pcie-designware-ep.o/
+pcie-designware-plat.o/
+
+/0              0           0     0     644     366872    `
+/19             0           0     0     644     347960    `
+/43             0           0     0     644     398376    `
+/65             0           0     0     644     221696    `

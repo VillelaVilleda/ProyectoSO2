@@ -1,0 +1,1 @@
+savedcmd_drivers/net/ethernet/intel/e1000/e1000.o := ld -m elf_x86_64 -z noexecstack --no-warn-rwx-segments   -r -o drivers/net/ethernet/intel/e1000/e1000.o @drivers/net/ethernet/intel/e1000/e1000.mod 
