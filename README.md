@@ -10,3 +10,4 @@
 
 ## Versión de kernel
 6.8.0-124-generic (Linux Mint)
+# ProyectoSO2
