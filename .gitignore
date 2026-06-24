@@ -1,0 +1,92 @@
+# ========================================================
+# IGNORAR (NO subir al repositorio)
+# ========================================================
+
+# --- Ejecutables compilados ---
+Programa/daemon/daemon_so2
+Programa/daemon/daemon
+*.o
+*.out
+*.exe
+*.so
+*.a
+
+# --- Módulos LKM compilados ---
+Programa/lkm/*.ko
+Programa/lkm/*.o
+Programa/lkm/*.mod
+Programa/lkm/.*.cmd
+Programa/lkm/modules.order
+Programa/lkm/Module.symvers
+Programa/lkm/*.mod.c
+Programa/lkm/*.mod.o
+
+# --- Logs y backups ---
+Programa/daemon/daemon.log
+Programa/daemon/*.bak
+*.log
+
+# --- Kernel (todo el kernel - demasiado grande) ---
+Kernel/linux-6.8.0/
+Kernel/*.iso
+Kernel/*.img
+Kernel/*.vmlinuz
+Kernel/*.initrd
+
+# --- Node modules (dashboard) ---
+Dashboard/node_modules/
+Dashboard/dist/
+Dashboard/.next/
+Dashboard/out/
+Dashboard/build/
+
+# --- IDE y editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Archivos de sistema ---
+*.tmp
+*.temp
+core
+*.core
+
+
+# ========================================================
+# INCLUIR (SÍ subir al repositorio)
+# ========================================================
+
+# ! = NEGACIÓN - Incluir estos archivos aunque estén en una carpeta ignorada
+
+# --- INCLUIR el código de las syscalls ---
+!Kernel/syscalls/
+!Kernel/syscalls/*.c
+!Kernel/syscalls/*.h
+!Kernel/syscalls/Makefile
+
+# --- INCLUIR la configuración del kernel (solo archivos esenciales) ---
+!Kernel/linux-6.8.0/.config
+!Kernel/linux-6.8.0/arch/x86/entry/syscalls/syscall_64.tbl
+!Kernel/linux-6.8.0/include/linux/syscalls.h
+
+# --- INCLUIR documentación y scripts ---
+!*.md
+!*.txt
+!*.sh
+!Programa/blackList/blacklist.json
+
+# --- INCLUIR archivos de configuración del proyecto ---
+!Makefile
+!README.md
+!.gitignore
+practica_1/lkm/*.ko
+practica_1/lkm/*.mod
+practica_1/lkm/*.mod.c
+practica_1/lkm/.*.cmd
+practica_1/lkm/modules.order
+practica_1/lkm/Module.symvers
+practica_1/daemon/daemon_monitor
